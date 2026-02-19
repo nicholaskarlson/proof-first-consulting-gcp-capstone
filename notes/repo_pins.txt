@@ -1,1 +1,25 @@
 == proof-first-casefiles ==
+branch_or_detached: HEAD
+commit: f698d6540984e626ffc2e4e09576832da365ff0f
+tags: book4-v1 
+
+== proof-first-event-contracts ==
+branch_or_detached: main
+commit: 6035f625d4bf124ee203476c039350dfdd28235e
+tags: 
+
+== proof-first-deploy-gcp ==
+branch_or_detached: main
+commit: cc867702068b57441e12890ee93a65fb04a14f5f
+tags: 
+
+== proof-first-backfills-gcp ==
+branch_or_detached: main
+commit: 075c1ffa03aa2ad277e2ce0039e5f8b450d93804
+tags: 
+
+== finance-pipeline-gcp ==
+branch_or_detached: main
+commit: 3b3fa05cb0a1075c0217f9cff75f0ef028eec2ed
+tags: book2-v1 
+
