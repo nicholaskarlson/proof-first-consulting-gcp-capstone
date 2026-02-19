@@ -6,3 +6,7 @@ tmp/
 .DS_Store
 
 repos/
+
+# local logs (non-deterministic)
+notes/logs/
+*.log
