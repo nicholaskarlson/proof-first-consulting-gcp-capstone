@@ -1,0 +1,6 @@
+repos/*/.git
+ops/.env
+tmp/
+*.tmp
+*.swp
+.DS_Store
